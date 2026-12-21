@@ -8,7 +8,7 @@
   <a href="../../releases/latest"><img alt="下载" src="https://img.shields.io/badge/下载-Android_·_Windows-F48120?style=for-the-badge"></a>
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10_·_11-0078D4?style=for-the-badge&logo=windows11&logoColor=white">
   <img alt="Android" src="https://img.shields.io/badge/Android-8.0+-159567?style=for-the-badge&logo=android&logoColor=white">
-  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-52606D?style=for-the-badge"></a>
+  <a href="LICENSE"><img alt="MIT + NO CLAUDE License (MITNC-1.0)" src="https://img.shields.io/badge/License-MITNC--1.0-52606D?style=for-the-badge"></a>a>
 </p>
 
 <p align="center"><strong>美观、安全、纯本地的 Cloudflare Workers 多账号额度监控工具。</strong></p>
@@ -117,4 +117,4 @@ Free code signing provided by [SignPath.io](https://signpath.io/), certificate b
 
 Cloudflare Analytics可能延迟数分钟，也不是官方计费计数器；临近100%时请预留余量。
 
-本项目使用 [MIT License](LICENSE)，与Cloudflare, Inc.无隶属或官方合作关系。
+本项目使用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)，与Cloudflare, Inc.无隶属或官方合作关系。
