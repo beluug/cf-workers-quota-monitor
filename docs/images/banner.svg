@@ -41,7 +41,7 @@
       <rect x="166" width="180" height="48" rx="24" fill="#F48120" opacity=".18"/>
       <text x="256" y="31" text-anchor="middle" fill="#FFB77B">Android 8+</text>
       <rect x="362" width="210" height="48" rx="24" fill="#73849A" opacity=".2"/>
-      <text x="467" y="31" text-anchor="middle" fill="#D3DAE4">MIT · 7×</text>
+      <text x="467" y="31" text-anchor="middle" fill="#D3DAE4">MITNC-1.0 · 7×</text>
     </g>
   </g>
 </svg>
