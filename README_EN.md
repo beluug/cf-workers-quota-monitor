@@ -42,4 +42,4 @@ Never use a Global API Key or publish a token in chat, issues, or GitHub.
 
 Tokens and cached usage stay on the device. Requests go directly to `api.cloudflare.com`. See [PRIVACY.md](PRIVACY.md), [SECURITY.md](SECURITY.md), and the [Windows guide](docs/Windows安装与使用.md).
 
-Licensed under the [MIT License](LICENSE). This independent project is not affiliated with Cloudflare, Inc. Analytics data may lag and is not the official billing counter.
+Licensed under the [MIT + NO CLAUDE License](LICENSE). This independent project is not affiliated with Cloudflare, Inc. Analytics data may lag and is not the official billing counter.
